@@ -13,4 +13,11 @@ evaluation with a computational cost of 5 billion multiply-adds per inference
 and with using less than 25 million parameters.  
 [[GitHub repo](https://github.com/tensorflow/models/tree/master/inception)]
 
+
+### SyntaxNet: Neural Models of Syntax
+A TensorFlow implementation of the models described in _Globally Normalized Transition-Based Neural Networks_ ([arXiv:1603.06042](https://arxiv.org/abs/1603.06042))
+
+As of OCT 2016 Parsey models are available for 40 languages trained on Universal Dependencies datasets, with support for text segmentation and morphological analysis. 
+[[GitHub repo](https://github.com/tensorflow/models/tree/master/syntaxnet)]
+
 ### Next Model
