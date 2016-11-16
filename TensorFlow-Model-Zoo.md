@@ -6,11 +6,7 @@ To submit a model edit this wiki and add an entry with links to your repo or oth
 ## Model Zoo Models
 
 ### Inception in TensorFlow
-Code in the linked repo demonstrates how to use TensorFlow to train and evaluate a type of convolutional neural network (CNN) on the academic data set [ImageNet](http://www.image-net.org/). The code demonstrates how to train the Inception v3 architecture as specified in:
-
-Rethinking the Inception Architecture for Computer Vision [[arXiv:1512.00567v3](http://arxiv.org/abs/1512.00567)]  
-Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, Zbigniew
-Wojna
+Code in the linked repo demonstrates how to use TensorFlow to train and evaluate a type of convolutional neural network (CNN) on the academic data set [ImageNet](http://www.image-net.org/). The code demonstrates how to train the Inception v3 architecture as specified in _Rethinking the Inception Architecture for Computer Vision_ [[arXiv:1512.00567v3](http://arxiv.org/abs/1512.00567)]
 
 This network achieves 21.2% top-1 and 5.6% top-5 error for single frame
 evaluation with a computational cost of 5 billion multiply-adds per inference
