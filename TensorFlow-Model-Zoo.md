@@ -5,13 +5,16 @@ To submit a model edit this wiki and add an entry with links to your repo or oth
 
 ## Model Zoo Models
 
-### Inception-BN full ImageNet model
-Inception-v2 model trained on full ImageNet dataset with 14,197,087 images in 21,841 classes. 
+### Inception in TensorFlow
+[ImageNet](http://www.image-net.org/) is a common academic data set in machine learning for training an image recognition system. Code in this directory demonstrates how to use TensorFlow to train and evaluate a type of convolutional neural network (CNN) on this academic data set. In particular, we demonstrate how to train the Inception v3 architecture as specified in:
+_[Rethinking the Inception Architecture for Computer Vision](http://arxiv.org/abs/1512.00567)_
+Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, Zbigniew
+Wojna
 
-The model was converted from the MXNet InceptionBN-21k network trained by Mu Li. Details and evaluation results can be found at https://github.com/dmlc/mxnet-model-gallery/blob/master/imagenet-21k-inception.md.
-
-[[GitHub repo](https://github.com/pertusa/InceptionBN-21K-for-Caffe)] 
-[[Paper](https://arxiv.org/abs/1502.03167)] 
-[[Original MXNet network](https://github.com/dmlc/mxnet-model-gallery/blob/master/imagenet-21k-inception.md)]
+This network achieves 21.2% top-1 and 5.6% top-5 error for single frame
+evaluation with a computational cost of 5 billion multiply-adds per inference
+and with using less than 25 million parameters. Below is a visualization of the
+model architecture.
+[[GitHub repo](https://github.com/tensorflow/models/tree/master/inception)] 
 
 ### Next Model
