@@ -15,6 +15,7 @@ This network achieves 21.2% top-1 and 5.6% top-5 error for single frame
 evaluation with a computational cost of 5 billion multiply-adds per inference
 and with using less than 25 million parameters. Below is a visualization of the
 model architecture.
+
 [[GitHub repo](https://github.com/tensorflow/models/tree/master/inception)] 
 
 ### Next Model
