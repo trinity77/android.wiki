@@ -3,7 +3,7 @@ The TensorFlow public Model Zoo is a collection of links to models created by re
 To submit a model edit this wiki and add an entry with links to your repo or other location storing the model and associated details.  When possible use the same structure as the inception model entry below.  
 
 
-## Model Zoo Models
+## Models
 
 ### Inception V3
 Code in the linked repo demonstrates how to use TensorFlow to train and evaluate a type of convolutional neural network (CNN) on the academic data set [ImageNet](http://www.image-net.org/). The code demonstrates how to train the Inception v3 architecture as specified in _Rethinking the Inception Architecture for Computer Vision_ ([arXiv:1512.00567v3](http://arxiv.org/abs/1512.00567))
