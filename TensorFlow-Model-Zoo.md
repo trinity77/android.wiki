@@ -6,7 +6,7 @@ To submit a model edit this wiki and add an entry with links to your repo or oth
 ## Model Zoo Models
 
 ### Inception in TensorFlow
-[ImageNet](http://www.image-net.org/) is a common academic data set in machine learning for training an image recognition system. Code in the linked repo demonstrates how to use TensorFlow to train and evaluate a type of convolutional neural network (CNN) on this academic data set. We demonstrate how to train the Inception v3 architecture as specified in:
+Code in the linked repo demonstrates how to use TensorFlow to train and evaluate a type of convolutional neural network (CNN) on the academic data set [ImageNet](http://www.image-net.org/). The code demonstrates how to train the Inception v3 architecture as specified in:
 
 [Rethinking the Inception Architecture for Computer Vision](http://arxiv.org/abs/1512.00567)  
 Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, Zbigniew
